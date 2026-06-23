@@ -1,0 +1,44 @@
+# ========================================
+# Build outputs
+# ========================================
+build/
+build*/
+
+# ========================================
+# Local SDK config (contains machine-specific paths)
+# ========================================
+sdkconfig
+sdkconfig.old
+sdkconfig.ci
+
+# ========================================
+# VS Code workspace settings (contains local absolute paths & COM port)
+# ========================================
+.vscode/
+
+# ========================================
+# Managed third-party components (like node_modules — can be restored via idf.py)
+# ========================================
+managed_components/
+
+# ========================================
+# ESP-IDF lock files (auto-generated)
+# ========================================
+dependencies.lock
+
+# ========================================
+# Other workspace folders — NOT part of these two projects
+# ========================================
+/BiYeSheJi/
+/BiYeSheJi - 副本.zip
+/Bise/
+/PID/
+/--1/
+/--2/
+
+# ========================================
+# IDE / OS junk
+# ========================================
+.clangd
+.DS_Store
+Thumbs.db
